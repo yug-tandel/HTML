@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="">
+        <label for="name">
+            Name: <input type="text" name="name" id="name">
+        </label>
+        <br> <br>
+        <label for="sex">Sex:</label>
+        <input type="radio" name="sex" id="m" value="male">
+        <label for="m">Male</label>
+        <input type="radio" name="sex" id="fem" value="female">
+        <label for="fem">Female</label>
+        <br><br>
+        
+        <label for="nation">Country:</label>
+        <select name="country" id="nation">
+            <option value="">Select an option</option>
+            <option value="India">India</option>
+            <option value="Canada">Canada</option>
+            <option value="Dubai">Dubai</option>
+            <option value="America">America</option>
+            <option value="Singapore">Singapore</option>
+            <option value="Australia">Austraila</option>
+        </select>
+        <br> <br>
+        <label for="message">Message:</label> <br>
+        <textarea name="comment" id="message" rows="5" cols="30"></textarea>
+        <br> <br>
+        <input type="checkbox" name="confirm" id="confirm" /> 
+        <label for="confirm">Subscribe?</label>
+        <br> <br>
+         <button>Submit</button>
+    </form>
+</body>
+</html>
